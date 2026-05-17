@@ -1,0 +1,332 @@
+* {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+body {
+  color: #292e3d;
+}
+
+.headers {
+  display: flex;
+  align-items: center;
+  padding: 12px 90px;
+  justify-content: space-between;
+}
+
+.logoBox {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.textHeader {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.textHeader span {
+  color: #f9995d;
+  font-size: 18px;
+  font-weight: bolder;
+}
+
+.Section1 {
+  background-image: url("./assets/522e6a5f380cba7232041d621d835a77aaeaf072.jpg");
+  height: 646px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  margin-bottom: 80px;
+}
+
+.h1 {
+  padding: 239px 112px;
+  font-size: 73px;
+  color: #292e3d;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+.section2 {
+  text-align: center;
+}
+
+.boxFlex2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 75%;
+  margin: auto;
+  margin-bottom: 84px;
+  gap: 70px;
+}
+
+.SectionInImg {
+  width: 90%;
+  margin: auto;
+  margin-bottom: 150px;
+}
+
+.aboutBox {
+  background-color: #2947a9;
+  color: white;
+  width: 340px;
+  padding: 50px 60px;
+  position: absolute;
+  top: 1280px;
+  left: 870px;
+}
+
+.more {
+  padding: 16px 20px;
+  background-color: white;
+  color: #2947A9;
+  font-size: 17px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+}
+
+.sections4 {
+  text-align: center;
+  background-color: #F6F8F7;
+  padding: 60px 0;
+}
+
+.sections4 h1 {
+  margin-bottom: 36px;
+  font-size: 36px;
+  font-weight: bolder;
+}
+
+.boxFlexService {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  width: 80%;
+  margin: auto;
+  row-gap: 50px;
+  justify-content: center;
+}  
+
+.sections6 {
+  padding: 122px 0;
+}
+
+.allBoxFlex {
+  display: flex;
+  width: 80%;
+  margin: auto;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.gridBox {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+}
+
+.boxTextFlex h1{
+  color: #2947A9;
+  font-size: 60px;
+  font-weight: bolder;
+  margin-bottom: 40px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.boxTextFlex p {
+  color: #525B7A;
+  font-size: 20px;
+  font-weight: bolder;
+  margin-bottom: 67px;
+}
+
+.buttonOfContact {
+  background-color: #2947A9;
+  color: white;
+  padding: 16px 20px;
+  border-radius: 2px;
+  width: 150px;
+  border: none;
+}
+
+.SectionsBackground {
+  background-image: url("./assets/unsplash_MP0bgaS_d1c.png");
+  height: 350px;
+  color: white;
+  display: flex;
+  align-items: center;
+  margin-bottom: 80px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.BOXFLEX {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 90%;
+  margin: auto;
+}
+
+.teexts h3{
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.teexts p {
+  font-size: 24px;
+  border-bottom: 1px solid white;
+}
+
+.buttons {
+  padding: 16px 20px;
+  background-color: transparent;
+  color: white;
+  border: 1px solid white;
+  font-size: 18px;
+  border-radius: 5px;
+}
+
+.Project {
+  text-align: center;
+}
+
+.allProjectFlex {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  width: 80%;
+  margin: 5% auto;
+  gap: 50px;
+}
+
+.buttonFlex {
+  display: flex;
+  align-items: center;
+  gap: 100px;
+  justify-content: center;
+}
+
+.buttonFlex button {
+  background-color: #292E3D;
+  color: white;
+  padding: 16px 20px;
+  border-radius: 5px;
+  font-size: 15px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: bolder;
+  width: 300px;
+  margin-bottom: 138px;
+}
+
+.FormSection {
+  text-align: center;
+  padding: 60px 0;
+  background-color: #F6F8F7;
+}
+
+.FormSection h1 {
+  font-size: 36px;
+  color: #292E3D;
+  margin-bottom: 20px;
+}
+
+.FormSection p {
+  color: #292E3D;
+  font-size: 20px;
+  margin-bottom: 38px;
+}
+
+.boxFlex {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+}
+
+.FormData input {
+  width: 280px;
+  padding: 10px 8px;
+  border-radius: 5px;
+  border: 1px solid #E0E3EB;
+  margin-bottom: 20px;
+}
+
+.FormData textarea {
+  min-width: 620px;
+  max-width: 620px;
+  min-height: 135px;
+  max-height: 135px;
+  border: 1px solid #E0E3EB;
+  padding: 10px 15px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.FormData button {
+  padding: 12px 20px;
+  background-color: #2947A9;
+  color: white;
+  font-size: 16px;
+  border-radius: 2px;
+  width: 280px;
+  border: none;
+}
+
+.allBoxFOoterFlex {
+  display: flex;
+  justify-content: space-between;
+  width: 85%;
+  margin: auto;
+  padding: 85px 0;
+  color: #292E3D;
+}
+
+.FooterLeft h4 {
+  margin-bottom: 32px;
+}
+
+.FooterRight h3 {
+  color: #2947a9;
+  margin-bottom: 20px;
+}
+
+.boxFlexxs {
+  display: flex;
+  align-items: center;
+  margin-bottom: 42px;
+  gap: 10px;
+}
+
+.boxFlexxs input {
+  padding: 10px 8px;
+  border-radius: 5px;
+  border: 1px solid #E0E3EB;
+  width: 280px;
+}
+
+.subscribe {
+  padding: 10px 20px;
+  background-color: #F9995D;
+  color: white;
+  font-size: 17px;
+  border: none;
+  width: 136px;
+  border-radius: 6px;
+}
+
+.iconFlex {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.backBlue {
+  background-color: #2947A9;
+  color: white;
+  padding: 26px 120px;
+}
+

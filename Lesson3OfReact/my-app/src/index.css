@@ -1,0 +1,102 @@
+.boxFlexstar {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 3% auto;
+}
+
+.boxflex22 {
+  display: flex;
+  align-items: center;
+  margin: 3% auto;
+}
+
+.boxflex22 img {
+  position: relative;
+  right: 10px;
+  top: 2px;
+}
+
+.box1 {
+  border-radius: 14px;
+  border: 1px solid #5e5e5e94;
+  padding: 40px 60px;
+}
+
+.boxFlexstar h5 {
+  font-size: 16px;
+  color: #0a093d;
+  font-weight: bolder;
+}
+
+.boxflex2 p {
+  color: #0a093d;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.p {
+  color: #8c8c8c;
+  font-size: 16px;
+  font-weight: bolder;
+  margin-bottom: 40px;
+}
+
+.boxcard {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  padding: 20px;
+  border-radius: 14px;
+  background-color: white;
+}
+
+.boxcard h4 {
+  font-size: 20px;
+  color: #2f2c4a;
+  font-weight: bolder;
+  margin-bottom: 15px;
+}
+
+.boxcard p {
+  color: #656464;
+  font-size: 18px;
+}
+
+.person1 {
+  padding: 30px 52px;
+  border: 4px solid #f3f3f380;
+}
+
+.person {
+    border: 5px dashed #FFAF2E;
+    border-radius: 50%;
+    padding: 10px;
+    margin-bottom: 30px;
+}
+
+.person1 h3{
+    color: #2F2C4A;
+    font-size: 22px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.person1 p {
+    color: #656464;
+    font-weight: bolder;
+}
+
+.computerBox img{
+    margin-bottom: 25px;
+}
+.computerBox h3, span {
+    margin-left: 25px;
+    margin-bottom: 25px;
+}
+
+.computerBox h3 {
+    font-size: 21px;
+    font-weight: bolder;
+    color: #2F2C4A;
+}

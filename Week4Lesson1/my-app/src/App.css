@@ -1,0 +1,23 @@
+#bg1 {
+  background-image: url("./assets/background.png");
+  height: 100vh;
+  background-position: center;
+  background-size: cover;
+}
+#bg2 {
+  background-image: url("./assets/background\ \(1\).png");
+  height: 100vh;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: white;
+  margin-bottom: 100px;
+}
+
+#imagessBg {
+  background-image: url("./assets/image\ copy\ 19.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: white;
+}

@@ -1,0 +1,23 @@
+{
+  "features": [
+    {
+      "id": "1",
+      "title": "Доставляем до 50 кг по Москве и области",
+      "image": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/23.jpg",
+      "status": true
+    },
+    {
+      "id": "2",
+      "title": "Доставляем на следующий день после приема заказа",
+      "image": "../src/assets/image copy 37.png",
+      "status": false
+    },
+    {
+      "id": "3",
+      "title": "GPS мониторинг ваших заказов на карте",
+      "description": "Отслеживайте ваши заказы в режиме реального времени через карту.",
+      "image": "../src/assets/image copy 38.png",
+      "status": true
+    }
+  ]
+}

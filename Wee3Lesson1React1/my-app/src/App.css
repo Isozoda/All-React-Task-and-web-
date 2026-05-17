@@ -1,0 +1,29 @@
+.cards-grid{
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 0 12px;
+}
+
+.user-card{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 140px;
+  border-radius: 8px;
+}
+
+.card-content{
+  padding-bottom: 8px;
+}
+
+.card-title{
+  margin: 0;
+}
+
+.card-actions{
+  display: flex;
+  justify-content: flex-end;
+}

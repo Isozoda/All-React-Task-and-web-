@@ -1,0 +1,12 @@
+#bg1 {
+    padding: 15px 0px;
+    background-image: url("./assets/image\ 147216.svg");
+    background-position: center;
+    background-size: cover;
+    margin-bottom: 80px;
+    color: white;
+}
+
+.left select {
+    width: 400px;
+}

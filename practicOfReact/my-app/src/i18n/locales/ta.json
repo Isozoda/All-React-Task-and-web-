@@ -1,0 +1,64 @@
+{
+  "header": {
+    "home": "Сафҳаи Асосӣ",
+    "courses": "Курсҳо",
+    "dashboard": "Панели Назорат",
+    "profile": "Профил",
+    "logout": "Баромад",
+    "login": "Дохил Шуд",
+    "register": "Қайд Кунед"
+  },
+  "auth": {
+    "login": "Дохил Шуд",
+    "register": "Қайд Кунед",
+    "email": "Почтаи Электронӣ",
+    "password": "Паролӣ",
+    "fullname": "Номи Пур",
+    "role": "Нақш",
+    "student": "Донишҷӯ",
+    "teacher": "Муаллим",
+    "submit": "Ирсол Кунед",
+    "noAccount": "Ҳеҷ ҳисоби Шумо нест?",
+    "haveAccount": "Ҳисобе ҳаст?",
+    "studentsLogin": "Дохили Донишҷӯён",
+    "teachersLogin": "Дохили Муаллимон"
+  },
+  "dashboard": {
+    "welcome": "Хуш Омадед",
+    "studentDashboard": "Панели Донишҷӯ",
+    "teacherDashboard": "Панели Муаллим",
+    "myCourses": "Курсҳои Ман",
+    "coursesCreated": "Курсҳо Сохта Шуда",
+    "progress": "Пешрафт",
+    "enrolled": "Қайд Кунонида"
+  },
+  "courses": {
+    "allCourses": "Ҳамаи Курсҳо",
+    "courseTitle": "Унвони Курс",
+    "description": "Тавсиф",
+    "price": "Қимат",
+    "duration": "Мудdat",
+    "level": "Сатҳ",
+    "enroll": "Қайд Кунед",
+    "enrolled": "Қайд Кунонида",
+    "instructor": "Муаллим",
+    "lessons": "Дарсҳо"
+  },
+  "common": {
+    "loading": "Боргузорӣ",
+    "error": "Хатогӣ",
+    "success": "Моффақиятӣ",
+    "cancel": "Ботил Кунед",
+    "save": "Сохт Кунед",
+    "delete": "Нест Кунед",
+    "edit": "Вироиш",
+    "close": "Пӯшед",
+    "search": "Ҷустуҷӯ",
+    "filter": "Филтр",
+    "sort": "Мураттаб Кунед"
+  },
+  "theme": {
+    "light": "Ранги Рӯшан",
+    "dark": "Ранги Сиёҳ"
+  }
+}

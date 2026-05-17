@@ -1,0 +1,29 @@
+#bg1 {
+  background-image: url("./assets/image.jpg");
+  height: 115vh;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+#bg2 {
+  background-image: url("./assets/bg-image.jpg");
+  height: 100vh;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+#bg4 {
+  background-image: url("./assets/background\ \(2\).png");
+  height: 100vh;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+#bg3 {
+  background-image: url("./assets/image\ copy\ 9.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}

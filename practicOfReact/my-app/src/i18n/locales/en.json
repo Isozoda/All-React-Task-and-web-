@@ -1,0 +1,64 @@
+{
+  "header": {
+    "home": "Home",
+    "courses": "Courses",
+    "dashboard": "Dashboard",
+    "profile": "Profile",
+    "logout": "Logout",
+    "login": "Login",
+    "register": "Register"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "email": "Email",
+    "password": "Password",
+    "fullname": "Full Name",
+    "role": "Role",
+    "student": "Student",
+    "teacher": "Teacher",
+    "submit": "Submit",
+    "noAccount": "Don't have an account?",
+    "haveAccount": "Already have an account?",
+    "studentsLogin": "Students Login",
+    "teachersLogin": "Teachers Login"
+  },
+  "dashboard": {
+    "welcome": "Welcome",
+    "studentDashboard": "Student Dashboard",
+    "teacherDashboard": "Teacher Dashboard",
+    "myCourses": "My Courses",
+    "coursesCreated": "Courses Created",
+    "progress": "Progress",
+    "enrolled": "Enrolled"
+  },
+  "courses": {
+    "allCourses": "All Courses",
+    "courseTitle": "Course Title",
+    "description": "Description",
+    "price": "Price",
+    "duration": "Duration",
+    "level": "Level",
+    "enroll": "Enroll",
+    "enrolled": "Enrolled",
+    "instructor": "Instructor",
+    "lessons": "Lessons"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "close": "Close",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort"
+  },
+  "theme": {
+    "light": "Light Mode",
+    "dark": "Dark Mode"
+  }
+}

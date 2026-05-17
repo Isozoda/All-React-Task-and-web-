@@ -1,0 +1,67 @@
+:root{
+  --container-max: 1200px;
+  --pad: 20px;
+  --radius: 14px;
+  --trans: 0.32s cubic-bezier(.2,.9,.2,1);
+  --glass-bg: rgba(255,255,255,0.06);
+}
+
+.container{max-width:var(--container-max);margin:0 auto;padding:0 24px}
+
+.home-page{font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;color:var(--text,#0f172a)}
+
+/* HERO */
+.hero-section{min-height:82vh;display:flex;align-items:center;justify-content:center;padding:72px var(--pad);position:relative;overflow:hidden}
+.hero-gradient{background:linear-gradient(120deg,#2b6ff6 0%,#8b5cf6 45%,#6d28d9 100%);color:#fff}
+.hero-content{max-width:900px;animation:fadeInUp .7s ease both;text-align:center}
+.hero-title{font-size:54px;font-weight:800;line-height:1.02;margin:8px 0 18px}
+.hero-title .highlight{background:linear-gradient(90deg,#fff 0%, rgba(255,255,255,0.85) 30%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-subtitle{font-size:18px;opacity:.95;margin-bottom:28px;max-width:760px;margin-left:auto;margin-right:auto}
+.hero-buttons{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.hero-btn{border-radius:12px;padding:12px 34px;font-weight:600;min-width:180px;transition:transform var(--trans),box-shadow var(--trans)}
+.hero-btn.primary{background:linear-gradient(90deg,#fff 0%, #e8f0ff 100%);color:#2b6ff6;border:none;box-shadow:0 10px 30px rgba(43,111,246,0.12)}
+.hero-btn.primary:hover{transform:translateY(-6px);box-shadow:0 20px 50px rgba(43,111,246,0.18)}
+.hero-btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.12);color:#fff}
+
+/* STATS */
+.stats-section{padding:72px var(--pad);background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0));backdrop-filter: blur(0px)}
+.stats-container{display:block}
+.stat-card{border-radius:12px;padding:22px;text-align:center;border:none;background:rgba(255,255,255,0.06);backdrop-filter:blur(6px);box-shadow:0 8px 30px rgba(11,20,40,0.06);transition:transform var(--trans),box-shadow var(--trans)}
+.stat-card:hover{transform:translateY(-8px);box-shadow:0 22px 50px rgba(37,99,235,0.12)}
+.stat-icon{font-size:26px;color:#fff;margin-bottom:8px;opacity:.95}
+.stat-value{font-size:30px;font-weight:800;color:#fff}
+.stat-title{font-size:13px;color:rgba(255,255,255,0.8);margin-top:6px}
+
+/* FEATURES */
+.features-section{padding:72px var(--pad);background:var(--bg,#fff);color:var(--text,#0f172a)}
+.features-section h2{text-align:center;font-size:36px;margin-bottom:36px;font-weight:800}
+.features-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:var(--container-max);margin:0 auto}
+.feature-card{padding:28px;border-radius:12px;background:#fff;box-shadow:0 8px 30px rgba(2,6,23,0.06);text-align:left;transition:transform var(--trans),box-shadow var(--trans)}
+.feature-card:hover{transform:translateY(-10px);box-shadow:0 28px 60px rgba(2,6,23,0.08)}
+.feature-icon{font-size:36px;margin-bottom:12px}
+.feature-card h3{font-size:18px;margin:0 0 8px;font-weight:700}
+.feature-card p{margin:0;color:rgba(15,23,42,0.7);line-height:1.6}
+
+/* CTA */
+.cta-section{padding:64px var(--pad);text-align:center}
+.cta-gradient{background:linear-gradient(120deg,#3b82f6 0%,#7c3aed 60%);color:#fff}
+.cta-content{max-width:900px;margin:0 auto}
+.cta-content h2{font-size:36px;margin-bottom:8px;font-weight:800}
+.cta-content p{opacity:.95;margin-bottom:22px}
+.cta-btn{border-radius:12px;padding:12px 38px;font-weight:700;transition:box-shadow var(--trans),transform var(--trans)}
+.cta-btn.glow{box-shadow:0 10px 30px rgba(124,58,237,0.14)}
+.cta-btn.glow:hover{box-shadow:0 24px 80px rgba(124,58,237,0.22);transform:translateY(-6px)}
+
+/* Dark theme overrides */
+.home-page.dark{--bg:linear-gradient(180deg,#070617,#0b1226);--text:#e6eefc}
+.home-page.dark .features-section{background:transparent}
+.home-page.dark .feature-card{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));border:1px solid rgba(255,255,255,0.04);box-shadow:0 8px 30px rgba(2,6,23,0.35)}
+.home-page.dark .stat-card{background:linear-gradient(180deg,rgba(255,255,255,0.03),rgba(255,255,255,0.01));box-shadow:0 8px 30px rgba(2,6,23,0.45)}
+
+/* Animations */
+@keyframes fadeInUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+
+/* Responsive */
+@media (max-width:1000px){.features-grid{grid-template-columns:repeat(2,1fr)}.hero-title{font-size:44px}}
+@media (max-width:640px){.features-grid{grid-template-columns:1fr}.hero-title{font-size:28px}.hero-subtitle{font-size:15px}.hero-buttons{flex-direction:column}.hero-btn{width:100%}}
+

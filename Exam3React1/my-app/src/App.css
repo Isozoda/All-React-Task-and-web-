@@ -1,0 +1,44 @@
+#Bagaga {
+  background-image: url("./assets/bg\ \(9\).png");
+  height: 100vh;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: white;
+}
+
+#bg2 {
+  background-image: url("./assets/image.png");
+  height: 353px;
+  color: white;
+  width: 217px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+#bg3 {
+  background-image: url("./assets/images.png");
+  height: 353px;
+  color: rgb(28, 27, 27);
+  width: 217px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+#bg4 {
+  background-image: url("./assets/images3.png");
+  height: 353px;
+  color: white;
+  width: 217px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+#bg-10 {
+  background-image: url("./assets/bg\(5\).png");
+  height: 65vh;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}

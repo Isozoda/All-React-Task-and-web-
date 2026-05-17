@@ -1,0 +1,431 @@
+* {
+  margin: 0;
+  font-family: sans-serif;
+  font-weight: 500;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 85%;
+  margin: auto;
+  padding: 1% 7%;
+  border-bottom: 1px solid #217bf4;
+  background: linear-gradient(white, #d4e7fe);
+}
+
+.texts {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  color: #2b2b39;
+}
+
+.search {
+  border: none;
+  outline: none;
+  color: gray;
+  padding: 1% 1%;
+  border-bottom: 2px solid #e5e5e5;
+}
+
+.boxFlex1 {
+  display: flex;
+  align-items: center;
+  padding: 50px 0;
+  justify-content: space-around;
+  margin-bottom: 96px;
+  background: linear-gradient(white, #d4e7fe);
+}
+
+.span {
+  background-color: #e3efff;
+  color: #217bf4;
+  padding: 12px 30px;
+  border-radius: 8px;
+}
+
+.leftBox h1 {
+  color: #0a093d;
+  font-size: 56px;
+  font-weight: bold;
+  margin: 25px 0;
+}
+
+.leftBox p {
+  color: #656464;
+  font-size: 18px;
+  margin-bottom: 42px;
+}
+
+.boxFLexOfButton {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.boxFLexOfButton button {
+  padding: 16px 42px;
+  border-radius: 14px;
+}
+
+.aboutButton {
+  background-color: #217bf4;
+  color: white;
+  border: none;
+}
+
+.invite {
+  background-color: transparent;
+  color: #217bf4;
+  border: 1px solid #217bf4;
+}
+
+.section2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 85%;
+  margin: auto;
+  margin-bottom: 50px;
+}
+
+.radioFlex {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  height: 40px;
+}
+
+.radioFlex p {
+  padding-top: 40px;
+}
+
+.gridBox {
+  display: grid;
+  grid-template-columns: 280px 280px;
+  grid-template-rows: 238px 238px;
+  gap: 20px;
+}
+
+.grid1 {
+  grid-column: 1/2;
+  grid-row: 1/3;
+  margin-top: 50px;
+}
+
+.grid2 {
+  border-radius: 8px;
+}
+
+.leftBox span {
+  color: #217bf4;
+}
+
+.leftBox h2 {
+  color: #0a093d;
+  font-size: 40px;
+  font-weight: bold;
+  margin: 20px 0;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+.leftBox p {
+  color: #656464;
+  font-size: 17px;
+}
+
+.discover {
+  padding: 14px 38px;
+  border-radius: 14px;
+  background-color: blue;
+  color: white;
+  border: none;
+}
+
+.sections3 {
+  display: flex;
+  width: 85%;
+  margin: 5% auto;
+  justify-content: space-between;
+  margin-bottom: 130px;
+}
+
+.textss {
+  text-align: center;
+  margin-bottom: 100px;
+  background: linear-gradient(#f1f6fd00, #f1f6fd, #f1f6fd, #ffffff);
+}
+
+.textss h1 {
+  color: #0a093d;
+  font-size: 36px;
+  font-weight: bolder;
+  margin: 20px auto;
+}
+
+.spann {
+  color: #217bf4;
+  font-size: 16px;
+  font-weight: bolder;
+}
+
+.gridBoxFlex {
+  display: grid;
+  grid-template-columns: repeat(2, 522px);
+  width: 90%;
+  margin: 2% auto;
+  justify-content: center;
+  gap: 90px;
+  text-align: start;
+  padding: 40px 0;
+}
+
+.texttt {
+  text-align: center;
+  margin: 8% auto;
+}
+
+.texttt h1 {
+  margin: 20px 0;
+  font-size: 36px;
+  font-weight: bolder;
+}
+
+.p {
+  margin-bottom: 40px;
+}
+
+.buttons3 {
+  display: flex;
+  align-items: center;
+  padding: 12px 15px;
+  background-color: #f1f7ff;
+  width: 454px;
+  gap: 50px;
+  border-radius: 14px;
+  margin-left: 550px;
+  justify-content: space-between;
+}
+
+.gridBoxs3 {
+  display: grid;
+  grid-template-columns: repeat(4, 270px);
+  width: 90%;
+  margin: 3% auto;
+  gap: 30px;
+  justify-content: center;
+}
+
+.imgButton {
+  display: flex;
+  align-items: center;
+  position: relative;
+  right: 23px;
+}
+
+.mobile {
+  width: 540px;
+}
+
+.backBlue {
+  display: flex;
+  align-items: center;
+  background-color: #e5f0fd;
+  justify-content: space-around;
+  padding-top: 44px;
+  margin-bottom: 96px;
+}
+
+.spannn {
+  color: #217bf4;
+  font-size: 18px;
+}
+
+.leftbackBlue h1 {
+  color: #0a093d;
+  font-size: 36px;
+  font-weight: bolder;
+  margin: 20px auto;
+}
+
+.leftbackBlue p {
+  color: #656464;
+  font-size: 16px;
+  font-weight: bolder;
+  margin-bottom: 36px;
+}
+
+.section6 {
+  text-align: center;
+}
+
+.h1 {
+  color: #0a093d;
+  font-size: 36px;
+  font-weight: bolder;
+  margin-top: 15px;
+  margin-bottom: 70px;
+}
+
+.gridBoxxs {
+  display: grid;
+  grid-template-columns: repeat(3, 340px);
+  gap: 40px;
+  text-align: start;
+  width: 85%;
+  margin: 3% auto;
+  justify-content: space-between;
+  margin-bottom: 96px;
+}
+
+.footer {
+  background-color: #2b2b39;
+  color: white;
+}
+
+.sutunns {
+  display: flex;
+  justify-content: space-between;
+  padding: 78px 0;
+  width: 85%;
+  margin: auto;
+}
+
+.sutunns h3 {
+  font-size: 20px;
+  margin-bottom: 22px;
+  font-weight: bolder;
+}
+
+.sutunns p {
+  color: #e7e7e7;
+  margin-bottom: 20px;
+}
+
+.email {
+  border: 1px solid #ffffffd9;
+  color: #717179;
+  padding: 14px 25px;
+  width: 250px;
+  border-radius: 14px;
+  outline: none;
+  background-color: transparent;
+}
+
+.boxFlexfoooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #20202d;
+  padding: 20px 135px;
+  width: 82%;
+  margin: auto;
+}
+
+@media (max-width: 768px) {
+  header {
+    gap: 20px;
+    width: 90%;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .texts {
+    flex-direction: column;
+    gap: 15px;
+    display: none;
+  }
+
+  .boxFlex1 {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 15px;
+  }
+
+  .boxFlex1 img {
+    width: 100%;
+  }
+
+  .leftBox h1 {
+    font-size: 32px;
+  }
+
+  .leftBox p {
+    font-size: 16px;
+  }
+
+  .boxFLexOfButton {
+    gap: 15px;
+    justify-content: center;
+  }
+
+  .section2 {
+    flex-direction: column;
+    gap: 30px;
+    width: 95%;
+  }
+
+  .gridBox {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .grid1 {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  .sections3 {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .gridBoxFlex {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    width: 95%;
+  }
+
+  .buttons3 {
+    width: 90%;
+    margin: auto;
+    gap: 15px;
+  }
+
+  .gridBoxs3 {
+    grid-template-columns: 1fr;
+    justify-content: center;
+  }
+
+  .backBlue {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 15px;
+  }
+
+  .mobile {
+    width: 100%;
+  }
+
+  .gridBoxxs {
+    grid-template-columns: 1fr;
+    width: 95%;
+    justify-items: center;
+  }
+
+  .sutunns {
+    flex-direction: column;
+    gap: 30px;
+    text-align: center;
+  }
+
+  .boxFlexfoooter {
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    width: 90%;
+    text-align: center;
+  }
+}
